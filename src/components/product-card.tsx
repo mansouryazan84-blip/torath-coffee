@@ -4,17 +4,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Heart, Plus, Minus, ShoppingCart, Info, Star, CheckCircle2 } from "lucide-react";
-import {
-  Dialog,
-  DialogContent,
-  DialogTitle,
-  DialogDescription
-} from "@/components/ui/dialog";
-import {
-  Drawer,
-  DrawerContent,
-  DrawerFooter,
-} from "@/components/ui/drawer";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { Drawer, DrawerContent, DrawerFooter } from "@/components/ui/drawer";
 import { useApp } from "@/lib/app-context";
 
 export interface Product {
@@ -47,7 +38,8 @@ export function ProductCard({ product }: ProductCardProps) {
   const [isFavorite, setIsFavorite] = useState(false);
   const [addedFlash, setAddedFlash] = useState(false);
 
-  const numericPrice = typeof product.price === "number" ? product.price : parseFloat(product.price);
+  const numericPrice =
+    typeof product.price === "number" ? product.price : parseFloat(product.price);
   const isAvailable = product.isAvailable ?? true;
   const inCart = cart.some((c) => c.id === product.id);
 
@@ -68,8 +60,9 @@ export function ProductCard({ product }: ProductCardProps) {
   return (
     <>
       <Card
-        className={`group relative overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl cursor-pointer flex flex-col h-full bg-card border border-border/60 hover:border-primary/40 ${!isAvailable ? "opacity-60 grayscale-[0.4]" : ""
-          }`}
+        className={`group relative overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl cursor-pointer flex flex-col h-full bg-card border border-border/60 hover:border-primary/40 ${
+          !isAvailable ? "opacity-60 grayscale-[0.4]" : ""
+        }`}
         onClick={() => setOpen(true)}
         style={{ borderRadius: "8px" }}
       >
@@ -103,7 +96,10 @@ export function ProductCard({ product }: ProductCardProps) {
               </Badge>
             )}
             {!isAvailable && (
-              <Badge variant="destructive" className="text-[10px] font-bold px-2 py-0.5 shadow-md border-0 rounded-md">
+              <Badge
+                variant="destructive"
+                className="text-[10px] font-bold px-2 py-0.5 shadow-md border-0 rounded-md"
+              >
                 {t("Sold Out", "نفد المخزون")}
               </Badge>
             )}
@@ -111,10 +107,15 @@ export function ProductCard({ product }: ProductCardProps) {
 
           {/* Favorite button */}
           <button
-            onClick={(e) => { e.stopPropagation(); setIsFavorite(!isFavorite); }}
+            onClick={(e) => {
+              e.stopPropagation();
+              setIsFavorite(!isFavorite);
+            }}
             className="absolute top-2.5 right-2.5 rounded-md bg-black/30 p-2 backdrop-blur-sm transition-all hover:bg-black/50 hover:scale-110 active:scale-95 z-10"
           >
-            <Heart className={`h-3.5 w-3.5 transition-all ${isFavorite ? "fill-red-400 text-red-400 scale-110" : "text-white"}`} />
+            <Heart
+              className={`h-3.5 w-3.5 transition-all ${isFavorite ? "fill-red-400 text-red-400 scale-110" : "text-white"}`}
+            />
           </button>
 
           {/* Title overlay */}
@@ -141,9 +142,7 @@ export function ProductCard({ product }: ProductCardProps) {
               )}
             </div>
             <div className="flex flex-col items-end shrink-0 gap-1">
-              <span className="text-base font-bold text-primary">
-                ${numericPrice.toFixed(2)}
-              </span>
+              <span className="text-base font-bold text-primary">${numericPrice.toFixed(2)}</span>
               {product.rating && (
                 <div className="flex items-center gap-0.5 text-[11px] font-semibold text-amber-500">
                   <Star className="h-3 w-3 fill-amber-500" />
@@ -158,7 +157,10 @@ export function ProductCard({ product }: ProductCardProps) {
               variant="outline"
               size="sm"
               className="h-8 text-xs flex-shrink-0 rounded-md border-border/80 hover:border-primary/50"
-              onClick={(e) => { e.stopPropagation(); setOpen(true); }}
+              onClick={(e) => {
+                e.stopPropagation();
+                setOpen(true);
+              }}
             >
               <Info className="h-3 w-3 mr-1 rtl:ml-1 rtl:mr-0" />
               {t("Details", "التفاصيل")}
@@ -166,12 +168,13 @@ export function ProductCard({ product }: ProductCardProps) {
 
             <Button
               size="sm"
-              className={`flex-1 h-8 text-xs rounded-md font-semibold transition-all duration-200 active:scale-95 ${addedFlash
-                ? "bg-emerald-500 hover:bg-emerald-500 text-white"
-                : inCart
-                  ? "bg-primary/15 text-primary border border-primary/30 hover:bg-primary hover:text-primary-foreground"
-                  : ""
-                }`}
+              className={`flex-1 h-8 text-xs rounded-md font-semibold transition-all duration-200 active:scale-95 ${
+                addedFlash
+                  ? "bg-emerald-500 hover:bg-emerald-500 text-white"
+                  : inCart
+                    ? "bg-primary/15 text-primary border border-primary/30 hover:bg-primary hover:text-primary-foreground"
+                    : ""
+              }`}
               disabled={!isAvailable}
               onClick={handleAddToCart}
             >
@@ -228,8 +231,16 @@ export function ProductCard({ product }: ProductCardProps) {
                 )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 <div className="absolute top-4 left-4 flex gap-2 flex-wrap">
-                  {product.isPopular && <Badge className="bg-amber-500 border-0 text-white text-xs font-bold rounded-md">★ {t("Popular", "شائع")}</Badge>}
-                  {product.isNew && <Badge className="bg-emerald-500 border-0 text-white text-xs font-bold rounded-md">{t("New", "جديد")}</Badge>}
+                  {product.isPopular && (
+                    <Badge className="bg-amber-500 border-0 text-white text-xs font-bold rounded-md">
+                      ★ {t("Popular", "شائع")}
+                    </Badge>
+                  )}
+                  {product.isNew && (
+                    <Badge className="bg-emerald-500 border-0 text-white text-xs font-bold rounded-md">
+                      {t("New", "جديد")}
+                    </Badge>
+                  )}
                 </div>
               </div>
 
@@ -250,9 +261,16 @@ export function ProductCard({ product }: ProductCardProps) {
   );
 }
 
-function ProductDetailContent({ product, inDialog = false }: { product: Product; inDialog?: boolean }) {
+function ProductDetailContent({
+  product,
+  inDialog = false,
+}: {
+  product: Product;
+  inDialog?: boolean;
+}) {
   const { t } = useApp();
-  const numericPrice = typeof product.price === "number" ? product.price : parseFloat(product.price);
+  const numericPrice =
+    typeof product.price === "number" ? product.price : parseFloat(product.price);
   const [selectedAddons, setSelectedAddons] = useState<number[]>([]);
 
   const addons = [
@@ -263,7 +281,7 @@ function ProductDetailContent({ product, inDialog = false }: { product: Product;
 
   const toggleAddon = (idx: number) => {
     setSelectedAddons((prev) =>
-      prev.includes(idx) ? prev.filter((i) => i !== idx) : [...prev, idx]
+      prev.includes(idx) ? prev.filter((i) => i !== idx) : [...prev, idx],
     );
   };
 
@@ -300,7 +318,9 @@ function ProductDetailContent({ product, inDialog = false }: { product: Product;
                 className={`h-3.5 w-3.5 ${s <= Math.round(product.rating!) ? "fill-amber-400 text-amber-400" : "text-muted-foreground/30"}`}
               />
             ))}
-            <span className="ml-1 text-xs font-semibold text-amber-500">{product.rating!.toFixed(1)}</span>
+            <span className="ml-1 text-xs font-semibold text-amber-500">
+              {product.rating!.toFixed(1)}
+            </span>
           </div>
         )}
       </div>
@@ -313,7 +333,10 @@ function ProductDetailContent({ product, inDialog = false }: { product: Product;
         <p className="text-sm text-muted-foreground leading-relaxed">
           {product.descriptionEn
             ? t(product.descriptionEn, product.descriptionAr!)
-            : t("A delightful choice crafted with premium heritage ingredients.", "خيار شهي محضر من أجود المكونات التراثية.")}
+            : t(
+                "A delightful choice crafted with premium heritage ingredients.",
+                "خيار شهي محضر من أجود المكونات التراثية.",
+              )}
         </p>
       </div>
 
@@ -347,22 +370,26 @@ function ProductDetailContent({ product, inDialog = false }: { product: Product;
             return (
               <label
                 key={idx}
-                className={`flex items-center justify-between p-3 rounded-md border cursor-pointer transition-all ${checked
-                  ? "border-primary/50 bg-primary/5 shadow-sm"
-                  : "border-border/60 hover:border-primary/30 hover:bg-muted/40"
-                  }`}
+                className={`flex items-center justify-between p-3 rounded-md border cursor-pointer transition-all ${
+                  checked
+                    ? "border-primary/50 bg-primary/5 shadow-sm"
+                    : "border-border/60 hover:border-primary/30 hover:bg-muted/40"
+                }`}
               >
                 <div className="flex items-center gap-3">
                   <div
-                    className={`h-4 w-4 rounded border-2 flex items-center justify-center transition-all ${checked ? "bg-primary border-primary" : "border-muted-foreground/30"
-                      }`}
+                    className={`h-4 w-4 rounded border-2 flex items-center justify-center transition-all ${
+                      checked ? "bg-primary border-primary" : "border-muted-foreground/30"
+                    }`}
                     onClick={() => toggleAddon(idx)}
                   >
                     {checked && <Plus className="h-2.5 w-2.5 text-primary-foreground" />}
                   </div>
                   <span className="text-sm font-medium">{t(addon.en, addon.ar)}</span>
                 </div>
-                <span className="text-sm font-semibold text-primary">+${addon.price.toFixed(2)}</span>
+                <span className="text-sm font-semibold text-primary">
+                  +${addon.price.toFixed(2)}
+                </span>
               </label>
             );
           })}
@@ -377,7 +404,8 @@ function ProductActionButtons({ product, onClose }: { product: Product; onClose:
   const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
   const isAvailable = product.isAvailable ?? true;
-  const numericPrice = typeof product.price === "number" ? product.price : parseFloat(product.price);
+  const numericPrice =
+    typeof product.price === "number" ? product.price : parseFloat(product.price);
 
   const handleAdd = () => {
     if (!isAvailable) return;
@@ -391,7 +419,10 @@ function ProductActionButtons({ product, onClose }: { product: Product; onClose:
       });
     }
     setAdded(true);
-    setTimeout(() => { setAdded(false); onClose(); }, 900);
+    setTimeout(() => {
+      setAdded(false);
+      onClose();
+    }, 900);
   };
 
   return (
@@ -424,8 +455,9 @@ function ProductActionButtons({ product, onClose }: { product: Product; onClose:
           {t("Cancel", "إلغاء")}
         </Button>
         <Button
-          className={`flex-1 rounded-md h-11 font-semibold text-sm transition-all ${added ? "bg-emerald-500 hover:bg-emerald-500" : ""
-            }`}
+          className={`flex-1 rounded-md h-11 font-semibold text-sm transition-all ${
+            added ? "bg-emerald-500 hover:bg-emerald-500" : ""
+          }`}
           disabled={!isAvailable}
           onClick={handleAdd}
         >

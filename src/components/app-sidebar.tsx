@@ -32,14 +32,44 @@ export function AppSidebar() {
   const currentPath = useRouterState({ select: (s) => s.location.pathname });
 
   const items = [
-    { url: "/menu/hot-starters", icon: Flame, en: "Hot Starters", ar: "المقبلات الساخنة", color: "text-orange-500" },
-    { url: "/menu/cold-starters", icon: Soup, en: "Cold Starters", ar: "المقبلات الباردة", color: "text-cyan-500" },
+    {
+      url: "/menu/hot-starters",
+      icon: Flame,
+      en: "Hot Starters",
+      ar: "المقبلات الساخنة",
+      color: "text-orange-500",
+    },
+    {
+      url: "/menu/cold-starters",
+      icon: Soup,
+      en: "Cold Starters",
+      ar: "المقبلات الباردة",
+      color: "text-cyan-500",
+    },
     { url: "/menu/salads", icon: Salad, en: "Salads", ar: "السلطات", color: "text-emerald-500" },
-    { url: "/menu/breakfast", icon: Sun, en: "Breakfast", ar: "الترويقة", color: "text-yellow-500" },
-    { url: "/menu/food", icon: UtensilsCrossed, en: "Food", ar: "مأكولات", color: "text-amber-500" },
+    {
+      url: "/menu/breakfast",
+      icon: Sun,
+      en: "Breakfast",
+      ar: "الترويقة",
+      color: "text-yellow-500",
+    },
+    {
+      url: "/menu/food",
+      icon: UtensilsCrossed,
+      en: "Food",
+      ar: "مأكولات",
+      color: "text-amber-500",
+    },
     { url: "/menu/sweets", icon: Cake, en: "Sweets", ar: "الحلويات", color: "text-pink-500" },
     { url: "/menu/coffee", icon: Coffee, en: "Coffee", ar: "القهوة", color: "text-amber-700" },
-    { url: "/menu/cold-drinks", icon: GlassWater, en: "Cold Drinks", ar: "المشروبات الباردة", color: "text-blue-500" },
+    {
+      url: "/menu/cold-drinks",
+      icon: GlassWater,
+      en: "Cold Drinks",
+      ar: "المشروبات الباردة",
+      color: "text-blue-500",
+    },
     { url: "/menu/shisha", icon: Wind, en: "Shisha", ar: "الشيشة", color: "text-purple-500" },
     { url: "/menu/games", icon: Gamepad2, en: "Games", ar: "الألعاب", color: "text-indigo-500" },
   ];
@@ -48,9 +78,7 @@ export function AppSidebar() {
     <Sidebar collapsible="icon" variant="inset">
       <SidebarHeader className="border-b border-sidebar-border/60 pb-3">
         <Link to="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
-          <div
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl p-1.5 shadow-inner"
-          >
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl p-1.5 shadow-inner">
             <img src={logo} alt="Turath" className="h-full w-full drop-shadow" />
           </div>
           <div className="flex flex-col leading-tight group-data-[collapsible=icon]:hidden">
@@ -79,17 +107,18 @@ export function AppSidebar() {
                       asChild
                       isActive={active}
                       tooltip={t(item.en, item.ar)}
-                      className={`rounded-lg transition-all duration-200 ${active
-                        ? "bg-primary/10 text-primary font-semibold shadow-sm"
-                        : "hover:bg-sidebar-accent/60"
-                        }`}
+                      className={`rounded-lg transition-all duration-200 ${
+                        active
+                          ? "bg-primary/10 text-primary font-semibold shadow-sm"
+                          : "hover:bg-sidebar-accent/60"
+                      }`}
                     >
                       <Link to={item.url} className="flex items-center gap-2.5 px-3 py-2">
-                        <item.icon className={`h-4 w-4 shrink-0 transition-colors ${active ? "text-primary" : item.color}`} />
+                        <item.icon
+                          className={`h-4 w-4 shrink-0 transition-colors ${active ? "text-primary" : item.color}`}
+                        />
                         <span className="text-sm">{t(item.en, item.ar)}</span>
-                        {active && (
-                          <span className="ml-auto h-1.5 w-1.5 rounded-full bg-primary" />
-                        )}
+                        {active && <span className="ml-auto h-1.5 w-1.5 rounded-full bg-primary" />}
                       </Link>
                     </SidebarMenuButton>
                   </SidebarMenuItem>

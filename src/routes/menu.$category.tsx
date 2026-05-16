@@ -69,7 +69,10 @@ function CategoryPage() {
               {t("Menu", "القائمة")}
             </span>
           </div>
-          <h1 className="text-3xl font-bold tracking-tight" style={{ fontFamily: "Georgia, serif" }}>
+          <h1
+            className="text-3xl font-bold tracking-tight"
+            style={{ fontFamily: "Georgia, serif" }}
+          >
             {t(meta.en, meta.ar)}
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
@@ -111,10 +114,11 @@ function CategoryPage() {
               <button
                 key={f.key}
                 onClick={() => setFilter(f.key)}
-                className={`px-3 py-1.5 text-xs font-semibold rounded-md border transition-all ${filter === f.key
+                className={`px-3 py-1.5 text-xs font-semibold rounded-md border transition-all ${
+                  filter === f.key
                     ? "bg-primary text-primary-foreground border-primary shadow-sm"
                     : "bg-background border-border/60 text-muted-foreground hover:border-primary/40 hover:text-foreground"
-                  }`}
+                }`}
               >
                 {t(f.en, f.ar)}
               </button>
@@ -126,10 +130,20 @@ function CategoryPage() {
       {/* Content */}
       {filtered.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-16 text-center gap-3">
-          <div className="h-16 w-16 rounded-md bg-muted flex items-center justify-center text-2xl">🔍</div>
+          <div className="h-16 w-16 rounded-md bg-muted flex items-center justify-center text-2xl">
+            🔍
+          </div>
           <p className="font-semibold text-foreground">{t("No items found", "لا توجد أصناف")}</p>
-          <p className="text-sm text-muted-foreground">{t("Try adjusting your search or filters", "جرّب تعديل البحث أو الفلاتر")}</p>
-          <button onClick={() => { setSearch(""); setFilter("all"); }} className="text-sm text-primary hover:underline font-medium">
+          <p className="text-sm text-muted-foreground">
+            {t("Try adjusting your search or filters", "جرّب تعديل البحث أو الفلاتر")}
+          </p>
+          <button
+            onClick={() => {
+              setSearch("");
+              setFilter("all");
+            }}
+            className="text-sm text-primary hover:underline font-medium"
+          >
             {t("Clear filters", "مسح الفلاتر")}
           </button>
         </div>
@@ -137,7 +151,10 @@ function CategoryPage() {
         <>
           {search || filter !== "all" ? (
             <p className="text-xs text-muted-foreground">
-              {t(`Showing ${filtered.length} result${filtered.length !== 1 ? "s" : ""}`, `عرض ${filtered.length} نتيجة`)}
+              {t(
+                `Showing ${filtered.length} result${filtered.length !== 1 ? "s" : ""}`,
+                `عرض ${filtered.length} نتيجة`,
+              )}
             </p>
           ) : null}
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

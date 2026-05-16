@@ -14,7 +14,8 @@ export const coldDrinksData: Product[] = [
     categoryEn: "Cold Drinks",
     categoryAr: "المشروبات الباردة",
     image: img_carrot_juice_0,
-    descriptionEn: "Freshly squeezed carrot juice packed with vitamins and natural sweetness — refreshing and nourishing.",
+    descriptionEn:
+      "Freshly squeezed carrot juice packed with vitamins and natural sweetness — refreshing and nourishing.",
     descriptionAr: "عصير جزر طازج معصور يدوياً غني بالفيتامينات والحلاوة الطبيعية، منعش ومغذٍّ.",
     ingredientsEn: ["Fresh Carrots", "Ice", "Lemon (optional)"],
     ingredientsAr: ["جزر طازج", "ثلج", "ليمون (اختياري)"],
@@ -30,8 +31,10 @@ export const coldDrinksData: Product[] = [
     categoryEn: "Cold Drinks",
     categoryAr: "المشروبات الباردة",
     image: img_cocktail_1,
-    descriptionEn: "A vibrant blend of seasonal fruits, served chilled with a splash of citrus for a tropical twist.",
-    descriptionAr: "مزيج من الفواكه الموسمية المنعشة مع لمسة حمضيات، يُقدّم بارداً لإحساس استوائي رائع.",
+    descriptionEn:
+      "A vibrant blend of seasonal fruits, served chilled with a splash of citrus for a tropical twist.",
+    descriptionAr:
+      "مزيج من الفواكه الموسمية المنعشة مع لمسة حمضيات، يُقدّم بارداً لإحساس استوائي رائع.",
     ingredientsEn: ["Mixed Fruits", "Citrus Juice", "Ice", "Sugar Syrup"],
     ingredientsAr: ["فواكه مشكلة", "عصير حمضيات", "ثلج", "شراب السكر"],
     rating: 4.6,
@@ -47,8 +50,10 @@ export const coldDrinksData: Product[] = [
     categoryEn: "Cold Drinks",
     categoryAr: "المشروبات الباردة",
     image: img_lemonade_juice_2,
-    descriptionEn: "Classic freshly squeezed lemonade with the perfect balance of tart and sweet, served over crushed ice.",
-    descriptionAr: "عصير ليمون طازج كلاسيكي بتوازن مثالي بين الحموضة والحلاوة، يُقدّم على الثلج المجروش.",
+    descriptionEn:
+      "Classic freshly squeezed lemonade with the perfect balance of tart and sweet, served over crushed ice.",
+    descriptionAr:
+      "عصير ليمون طازج كلاسيكي بتوازن مثالي بين الحموضة والحلاوة، يُقدّم على الثلج المجروش.",
     ingredientsEn: ["Fresh Lemons", "Water", "Sugar", "Crushed Ice", "Mint"],
     ingredientsAr: ["ليمون طازج", "ماء", "سكر", "ثلج مجروش", "نعناع"],
     rating: 4.4,
@@ -79,7 +84,8 @@ export const coldDrinksData: Product[] = [
     categoryEn: "Cold Drinks",
     categoryAr: "المشروبات الباردة",
     image: img_water_4,
-    descriptionEn: "Pure chilled mineral water to keep you refreshed and hydrated throughout your visit.",
+    descriptionEn:
+      "Pure chilled mineral water to keep you refreshed and hydrated throughout your visit.",
     descriptionAr: "مياه معدنية باردة نقية تبقيك منعشاً ورطب الحلق طوال زيارتك.",
     ingredientsEn: ["Mineral Water"],
     ingredientsAr: ["مياه معدنية"],

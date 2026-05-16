@@ -10,7 +10,8 @@ export const pastaData: Product[] = [
     categoryAr: "المعكرونة",
     descriptionEn: "Penne pasta in a spicy tomato sauce with garlic.",
     descriptionAr: "معكرونة بيني بصلصة الطماطم الحارة مع الثوم.",
-    image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&q=80&w=600&h=400",
+    image:
+      "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&q=80&w=600&h=400",
     isPopular: true,
     rating: 4.7,
     calories: 450,
@@ -24,7 +25,8 @@ export const pastaData: Product[] = [
     categoryAr: "المعكرونة",
     descriptionEn: "Fettuccine tossed in a rich, creamy parmesan sauce.",
     descriptionAr: "فيتوتشيني مع صلصة البارميزان الكريمية الغنية.",
-    image: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&q=80&w=600&h=400",
+    image:
+      "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&q=80&w=600&h=400",
     isPopular: true,
     rating: 4.8,
     calories: 600,
@@ -38,9 +40,10 @@ export const pastaData: Product[] = [
     categoryAr: "المعكرونة",
     descriptionEn: "Classic spaghetti served with a hearty meat sauce.",
     descriptionAr: "سباغيتي كلاسيكية تقدم مع صلصة لحم غنية.",
-    image: "https://images.unsplash.com/photo-1626844131082-256783844137?auto=format&fit=crop&q=80&w=600&h=400",
+    image:
+      "https://images.unsplash.com/photo-1626844131082-256783844137?auto=format&fit=crop&q=80&w=600&h=400",
     isAvailable: true,
     rating: 4.6,
     calories: 550,
-  }
+  },
 ];
