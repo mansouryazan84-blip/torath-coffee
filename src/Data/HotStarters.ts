@@ -10,9 +10,19 @@ export const hotStartersData: Product[] = [
     categoryEn: "Hot Starters",
     categoryAr: "المقبلات الساخنة",
     image: img_kebbe_0,
-    descriptionEn: "Crispy golden-fried bulgur shells stuffed with seasoned ground meat, pine nuts, and warm heritage spices.",
-    descriptionAr: "كبة مقلية بقشرة برغل مقرمشة محشوة باللحم المتبّل والصنوبر والبهارات التراثية العطرية.",
-    ingredientsEn: ["Bulgur", "Ground Meat", "Pine Nuts", "Onion", "Allspice", "Cinnamon", "Cooking Oil"],
+    descriptionEn:
+      "Crispy golden-fried bulgur shells stuffed with seasoned ground meat, pine nuts, and warm heritage spices.",
+    descriptionAr:
+      "كبة مقلية بقشرة برغل مقرمشة محشوة باللحم المتبّل والصنوبر والبهارات التراثية العطرية.",
+    ingredientsEn: [
+      "Bulgur",
+      "Ground Meat",
+      "Pine Nuts",
+      "Onion",
+      "Allspice",
+      "Cinnamon",
+      "Cooking Oil",
+    ],
     ingredientsAr: ["برغل", "لحم مفروم", "صنوبر", "بصل", "بهار حلو", "قرفة", "زيت للقلي"],
     rating: 4.8,
     isPopular: true,

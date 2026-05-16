@@ -41,7 +41,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setDir(savedDir);
     setTheme(savedTheme);
     if (savedCart) {
-      try { setCart(JSON.parse(savedCart)); } catch { }
+      try {
+        setCart(JSON.parse(savedCart));
+      } catch {}
     }
   }, []);
 
@@ -64,7 +66,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setCart((prev) => {
       const existing = prev.find((c) => c.id === item.id);
       if (existing) {
-        return prev.map((c) => c.id === item.id ? { ...c, quantity: c.quantity + 1 } : c);
+        return prev.map((c) => (c.id === item.id ? { ...c, quantity: c.quantity + 1 } : c));
       }
       return [...prev, { ...item, quantity: 1 }];
     });
@@ -78,7 +80,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (qty <= 0) {
       setCart((prev) => prev.filter((c) => c.id !== id));
     } else {
-      setCart((prev) => prev.map((c) => c.id === id ? { ...c, quantity: qty } : c));
+      setCart((prev) => prev.map((c) => (c.id === id ? { ...c, quantity: qty } : c)));
     }
   }, []);
 

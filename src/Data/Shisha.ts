@@ -8,7 +8,8 @@ export const shishaData: Product[] = [
     price: 15,
     categoryEn: "Shisha",
     categoryAr: "الشيشة",
-    descriptionEn: "The classic Middle Eastern shisha blend — sweet apple with a subtle anise twist, smooth and satisfying.",
+    descriptionEn:
+      "The classic Middle Eastern shisha blend — sweet apple with a subtle anise twist, smooth and satisfying.",
     descriptionAr: "خلطة الشيشة الشرقية الكلاسيكية — تفاح حلو مع لمسة يانسون خفيفة، ناعمة ومُرضية.",
     ingredientsEn: ["Apple Molasses", "Anise Blend", "Natural Flavoring"],
     ingredientsAr: ["معسل تفاح", "يانسون", "نكهات طبيعية"],
@@ -23,7 +24,8 @@ export const shishaData: Product[] = [
     price: 15,
     categoryEn: "Shisha",
     categoryAr: "الشيشة",
-    descriptionEn: "Sweet ripe grape flavor fused with cool fresh mint — a refreshing and aromatic smoke session.",
+    descriptionEn:
+      "Sweet ripe grape flavor fused with cool fresh mint — a refreshing and aromatic smoke session.",
     descriptionAr: "نكهة عنب ناضج مع نعناع بارد ومنعش — جلسة شيشة عطرية ومُنعِشة.",
     ingredientsEn: ["Grape Molasses", "Fresh Mint Extract", "Natural Flavoring"],
     ingredientsAr: ["معسل عنب", "خلاصة نعناع طازج", "نكهات طبيعية"],
@@ -37,7 +39,8 @@ export const shishaData: Product[] = [
     price: 15,
     categoryEn: "Shisha",
     categoryAr: "الشيشة",
-    descriptionEn: "Light and fruity watermelon shisha — juicy, sweet, and perfect for a laid-back summer vibe.",
+    descriptionEn:
+      "Light and fruity watermelon shisha — juicy, sweet, and perfect for a laid-back summer vibe.",
     descriptionAr: "شيشة بطيخ خفيفة وفاكهية — عصيرية وحلوة، مثالية لأجواء صيفية هادئة.",
     ingredientsEn: ["Watermelon Molasses", "Natural Flavoring"],
     ingredientsAr: ["معسل بطيخ", "نكهات طبيعية"],
@@ -52,7 +55,8 @@ export const shishaData: Product[] = [
     price: 15,
     categoryEn: "Shisha",
     categoryAr: "الشيشة",
-    descriptionEn: "Zesty lemon paired with cool mint — a tangy, refreshing blend that keeps you coming back for more.",
+    descriptionEn:
+      "Zesty lemon paired with cool mint — a tangy, refreshing blend that keeps you coming back for more.",
     descriptionAr: "ليمون حامض مع نعناع بارد — مزيج لاذع ومنعش يجعلك تعود إليه مراراً.",
     ingredientsEn: ["Lemon Molasses", "Mint Extract", "Natural Flavoring"],
     ingredientsAr: ["معسل ليمون", "خلاصة نعناع", "نكهات طبيعية"],

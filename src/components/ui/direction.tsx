@@ -1,1 +1,1 @@
-export { DirectionProvider } from "@radix-ui/react-direction"
+export { DirectionProvider } from "@radix-ui/react-direction";

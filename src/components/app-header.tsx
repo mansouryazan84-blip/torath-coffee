@@ -10,16 +10,9 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetFooter,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetFooter } from "@/components/ui/sheet";
 import { useState } from "react";
 import { useApp } from "@/lib/app-context";
-
 
 const labels: Record<string, { en: string; ar: string }> = {
   menu: { en: "Menu", ar: "القائمة" },
@@ -37,12 +30,20 @@ const labels: Record<string, { en: string; ar: string }> = {
   breakfast: { en: "Breakfast", ar: "الترويقة" },
 };
 
-
 // ─── AppHeader ───────────────────────────────────────────────────────────────
 export function AppHeader() {
   const {
-    dir, theme, toggleDir, toggleTheme, t,
-    cart, cartCount, cartTotal, updateQty, removeFromCart, clearCart,
+    dir,
+    theme,
+    toggleDir,
+    toggleTheme,
+    t,
+    cart,
+    cartCount,
+    cartTotal,
+    updateQty,
+    removeFromCart,
+    clearCart,
   } = useApp();
 
   const pathname = useRouterState({ select: (s) => s.location.pathname });
@@ -67,32 +68,31 @@ export function AppHeader() {
         {/* Breadcrumb */}
         <Breadcrumb className="flex-1 min-w-0">
           <BreadcrumbList className="flex-nowrap">
-            {segments.filter((seg) => seg !== "menu").map((seg, i, arr) => {
-              const isLast = i === arr.length - 1;
-              const label = labels[seg] ? t(labels[seg].en, labels[seg].ar) : seg;
-              return (
-                <span key={seg} className="flex items-center gap-1">
-                  {i > 0 && (
-                    <BreadcrumbSeparator className="text-muted-foreground/40" />
-                  )}
-                  <BreadcrumbItem>
-                    {isLast ? (
-                      <BreadcrumbPage className="font-semibold text-foreground text-sm">
-                        {label}
-                      </BreadcrumbPage>
-                    ) : (
-                      <span className="text-muted-foreground/70 text-sm">{label}</span>
-                    )}
-                  </BreadcrumbItem>
-                </span>
-              );
-            })}
+            {segments
+              .filter((seg) => seg !== "menu")
+              .map((seg, i, arr) => {
+                const isLast = i === arr.length - 1;
+                const label = labels[seg] ? t(labels[seg].en, labels[seg].ar) : seg;
+                return (
+                  <span key={seg} className="flex items-center gap-1">
+                    {i > 0 && <BreadcrumbSeparator className="text-muted-foreground/40" />}
+                    <BreadcrumbItem>
+                      {isLast ? (
+                        <BreadcrumbPage className="font-semibold text-foreground text-sm">
+                          {label}
+                        </BreadcrumbPage>
+                      ) : (
+                        <span className="text-muted-foreground/70 text-sm">{label}</span>
+                      )}
+                    </BreadcrumbItem>
+                  </span>
+                );
+              })}
           </BreadcrumbList>
         </Breadcrumb>
 
         {/* Controls */}
         <div className="flex items-center gap-2 shrink-0">
-
           {/* Language toggle */}
           <Button
             variant="ghost"
@@ -158,10 +158,7 @@ export function AppHeader() {
 
       {/* ── Cart Drawer ─────────────────────────────────────────────────── */}
       <Sheet open={cartOpen} onOpenChange={setCartOpen}>
-        <SheetContent
-          className="flex flex-col w-full sm:max-w-md p-0 gap-0"
-          side="right"
-        >
+        <SheetContent className="flex flex-col w-full sm:max-w-md p-0 gap-0" side="right">
           {/* Header */}
           <SheetHeader className="px-6 py-5 border-b border-border/50 shrink-0">
             <SheetTitle className="flex items-center gap-2.5 text-base font-bold">

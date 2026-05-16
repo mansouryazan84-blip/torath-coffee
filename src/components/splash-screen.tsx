@@ -10,15 +10,20 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
     const t1 = setTimeout(() => setPhase("hold"), 600);
     const t2 = setTimeout(() => setPhase("exit"), 2400);
     const t3 = setTimeout(onDone, 2900);
-    return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); };
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+      clearTimeout(t3);
+    };
   }, [onDone]);
 
   const isVisible = phase !== "exit";
 
   return (
     <div
-      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden transition-opacity duration-500 ${isVisible ? "opacity-100" : "opacity-0 pointer-events-none"
-        }`}
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden transition-opacity duration-500 ${
+        isVisible ? "opacity-100" : "opacity-0 pointer-events-none"
+      }`}
       style={{ background: "var(--splash-bg, oklch(0.13 0.04 45))" }}
     >
       {/* Decorative radial glow */}
@@ -50,8 +55,11 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
 
       {/* Logo */}
       <div
-        className={`relative transition-all duration-700 ${phase === "enter" ? "opacity-0 scale-75 translate-y-4" : "opacity-100 scale-100 translate-y-0"
-          }`}
+        className={`relative transition-all duration-700 ${
+          phase === "enter"
+            ? "opacity-0 scale-75 translate-y-4"
+            : "opacity-100 scale-100 translate-y-0"
+        }`}
       >
         {/* Outer gold ring */}
         <div
@@ -79,21 +87,27 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
 
       {/* Text */}
       <div
-        className={`mt-8 text-center transition-all duration-700 delay-200 ${phase === "enter" ? "opacity-0 translate-y-4" : "opacity-100 translate-y-0"
-          }`}
+        className={`mt-8 text-center transition-all duration-700 delay-200 ${
+          phase === "enter" ? "opacity-0 translate-y-4" : "opacity-100 translate-y-0"
+        }`}
       >
         <h1
           className="text-5xl font-bold tracking-widest uppercase"
-          style={{ color: "oklch(0.93 0.08 55)", letterSpacing: "0.22em", fontFamily: "Georgia, serif" }}
+          style={{
+            color: "oklch(0.93 0.08 55)",
+            letterSpacing: "0.22em",
+            fontFamily: "Georgia, serif",
+          }}
         >
-           {t("turath café", "تراث كافي")}
+          {t("turath café", "تراث كافي")}
         </h1>
       </div>
 
       {/* Loading dots */}
       <div
-        className={`mt-12 flex gap-2 transition-all duration-700 delay-400 ${phase === "enter" ? "opacity-0" : "opacity-100"
-          }`}
+        className={`mt-12 flex gap-2 transition-all duration-700 delay-400 ${
+          phase === "enter" ? "opacity-0" : "opacity-100"
+        }`}
       >
         {[0, 1, 2].map((i) => (
           <span

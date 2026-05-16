@@ -7,6 +7,7 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import appCss from "../styles.css?url";
 import { AppProvider, useApp } from "@/lib/app-context";
@@ -76,17 +77,37 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "turath-coffee" },
-      { name: "description", content: "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout." },
+      {
+        name: "description",
+        content:
+          "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout.",
+      },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "turath-coffee" },
-      { property: "og:description", content: "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout." },
+      {
+        property: "og:description",
+        content:
+          "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "turath-coffee" },
-      { name: "twitter:description", content: "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ec6ca023-df45-4d39-bcf6-221fca78c108/id-preview-30235731--8e8b7696-ec37-4f11-b431-3e7c105611a9.lovable.app-1778882856764.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ec6ca023-df45-4d39-bcf6-221fca78c108/id-preview-30235731--8e8b7696-ec37-4f11-b431-3e7c105611a9.lovable.app-1778882856764.png" },
+      {
+        name: "twitter:description",
+        content:
+          "Torath Coffee Explorer is a web application for exploring a menu with a dynamic sidebar and content layout.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ec6ca023-df45-4d39-bcf6-221fca78c108/id-preview-30235731--8e8b7696-ec37-4f11-b431-3e7c105611a9.lovable.app-1778882856764.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/ec6ca023-df45-4d39-bcf6-221fca78c108/id-preview-30235731--8e8b7696-ec37-4f11-b431-3e7c105611a9.lovable.app-1778882856764.png",
+      },
     ],
     links: [
       {
@@ -110,6 +131,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <SpeedInsights />
       </body>
     </html>
   );

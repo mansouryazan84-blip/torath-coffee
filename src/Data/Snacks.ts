@@ -25,7 +25,8 @@ export const snacksData: Product[] = [
     categoryAr: "وجبات خفيفة",
     descriptionEn: "Tortilla chips loaded with melted cheese and jalapeños.",
     descriptionAr: "رقائق تورتيلا مغطاة بالجبن المذاب والهلابينو.",
-    image: "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=600&h=400",
+    image:
+      "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&q=80&w=600&h=400",
     isPopular: true,
     rating: 4.6,
     calories: 450,
@@ -39,9 +40,10 @@ export const snacksData: Product[] = [
     categoryAr: "وجبات خفيفة",
     descriptionEn: "Crispy breaded chicken breast strips.",
     descriptionAr: "شرائح صدر دجاج مقرمشة ومغطاة بالبقسماط.",
-    image: "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&q=80&w=600&h=400",
+    image:
+      "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&q=80&w=600&h=400",
     isAvailable: true,
     rating: 4.8,
     calories: 420,
-  }
+  },
 ];
